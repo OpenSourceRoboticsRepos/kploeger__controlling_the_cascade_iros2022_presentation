@@ -4,23 +4,23 @@ year: 2022
 repo: kploeger__controlling_the_cascade_iros2022_presentation
 url: https://github.com/kploeger/controlling_the_cascade_iros2022_presentation
 commit: 9549b83
-paper: Controlling the Cascade: Kinematic Planning for N-ball Toss Juggling
+paper: "Controlling the Cascade: Kinematic Planning for N-ball Toss Juggling"
 languages: HTML, JavaScript (reveal.js)
 ros: none
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, docker/check_slides.sh
 base_image: python:3.11-alpine
-gpu_required: no
+gpu_required: "no"
 data: bundled (slides, figures, videos)
 demo: serves the reveal.js presentation headless and checks index.html + all local assets return HTTP 200
 run_command: docker build --progress=plain -t osrr/kploeger__controlling_the_cascade_iros2022_presentation:demo . && docker run --rm --name osrr_cascade_slides osrr/kploeger__controlling_the_cascade_iros2022_presentation:demo
 result: not_replicable
-result_detail: repo is only the conference slides (no planner code); deck served headless, 40 slides, 25/25 local assets HTTP 200, [demo] RESULT: PASS
+result_detail: "repo is only the conference slides (no planner code); deck served headless, 40 slides, 25/25 local assets HTTP 200, [demo] RESULT: PASS"
 fixes: none needed
 image_size: 66 MB
 build_minutes: 0.1
 work_minutes: 10
-date: 2026-12-04
+date: "2026-12-04"
 ---
 
 ## Summary
