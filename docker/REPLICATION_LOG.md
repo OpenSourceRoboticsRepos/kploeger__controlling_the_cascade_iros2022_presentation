@@ -51,7 +51,8 @@ repo's README; it would be the target for an actual replication.
 
 ## How to reproduce
 ```
-cd /data/ecervera/OSRR/IROS/2022/repos/kploeger__controlling_the_cascade_iros2022_presentation
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/kploeger__controlling_the_cascade_iros2022_presentation.git
+cd kploeger__controlling_the_cascade_iros2022_presentation
 docker build --progress=plain -t osrr/kploeger__controlling_the_cascade_iros2022_presentation:demo .
 docker run --rm --name osrr_cascade_slides osrr/kploeger__controlling_the_cascade_iros2022_presentation:demo
 # to view: add -p 8000:8000 and command: python3 -m http.server 8000 --directory /srv/slides
